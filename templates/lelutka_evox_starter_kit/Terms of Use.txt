@@ -1,0 +1,58 @@
+LeLutka Starter Kit, terms of use
+
+This Starter Kit is a free, public-access resource for learning, personal use, and building up your store content toward the official designer kit. Please read these terms carefully before publishing anything made with it.
+
+What you can sell
+
+You can sell products you create using this kit:
+
+- Skin textures painted by you
+- Makeup, lashes, freckles, beauty marks, and other face textures
+- Eye textures (iris and sclera designs)
+- Tattoos and body art that use the EvoX UV
+
+When you paint a face on top of one of the included base tones, the finished skin you create is what you are selling. The base tone is your canvas, your face work is the artwork on top of it.
+
+What you cannot sell, share, or redistribute
+
+- The female head mesh
+- The male head mesh
+- The eye mesh
+- LeLutka's HD makeup layers, lash UV references, or any other LeLutka-made textures included in the kit
+- The Substance Painter project file, the Photoshop files, or any other source files from this kit
+- Any modified version of the above
+
+In short: sell what you create, never resell the kit or anything we put in it.
+
+EvoX labelling, mandatory
+
+Every product made with this kit must be clearly labelled as EvoX on the vendor image inworld or on the Marketplace main listing image. This tells customers your product works on LeLutka heads using the EvoX UV. The COMPATIBILITY-EvoX.png included in the kit is provided if you want to use it visually, but the text label is what's required.
+
+Copyright
+
+The LeLutka head meshes, eye mesh, UV layouts, and all included reference files are copyrighted by LeLutka. The Glam Affair, Not Found, and Velour base tones remain the property of their respective creators and are licensed for use as the base layer in products made with this kit. They cannot be redistributed or sold as standalone tone files.
+
+Path to the official designer kit
+
+For creators who want to go pro, this Starter Kit is the entry point. When you have built a small body of work, you can apply for the official LeLutka designer programme, which gives you access to:
+
+
+- The 3D Paint Kit (head-specific Substance Painter files for individual Evolution heads, for example Avalon, Vela, Rune)
+- The Rig Kit (Maya, Blender and .dae files for rigged accessories, hair, jewellery)
+
+When you're ready to apply
+
+You can register via the #register channel on the LeLutka Discord when you have:
+
+- An active inworld store or Marketplace presence
+- Around eight or more relevant items published
+- An active social media presence (Flickr, Instagram, Facebook, or similar)
+- Content activity within the last three months
+
+Applications are reviewed by the LeLutka team. We aim to respond within a few days, please don't expect an instant outcome. If you need a specific tier (3D Paint or Rig) after your initial approval, use the Upgrade Kit button in #register rather than DMing the team.
+
+Questions
+
+For technical questions about the kit, post in #district-chat on the LeLutka Discord. Other designers there can answer software-specific questions faster than the LeLutka team can.
+
+LeLutka

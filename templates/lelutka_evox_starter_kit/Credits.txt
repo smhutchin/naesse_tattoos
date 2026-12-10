@@ -1,0 +1,25 @@
+LeLutka Starter Kit, skin tone credits
+
+The base skin tones included in this kit are provided by:
+
+- Glam Affair
+- Not Found
+- Velour
+
+Thanks to all three for supporting LeLutka and our designer community by sharing these textures with us.
+
+How the included tones work
+
+The kit contains four starter tones: one light and one dark for the female head, and one light and one dark for the male head. They have no face features painted on, only the skin tone. Your job as the creator is to paint the face on top of these base tones. You can also modify the ear and neck textures if you like. Keep the skin tone itself as close to the provided base as possible, so the finished head blends naturally with the body skin your customers already wear from these brands.
+
+If you want to ship a full skin line
+
+Two starter tones per gender are enough to learn and experiment, but they are not enough to release a viable product. A complete skin line needs the full tone range, so customers can buy your skin in any shade matched to their body.
+
+To get access to the full tone range from any of these brands, contact their store managers directly. Each brand handles its own designer access and tone packs on their own terms.
+
+Copyright
+
+The LeLutka mesh heads, eye mesh, UV layouts, and all related kit assets are copyrighted by LeLutka. The included base tones remain the property of their respective creators and are licensed for use as the base layer in products made with this kit.
+
+LeLutka

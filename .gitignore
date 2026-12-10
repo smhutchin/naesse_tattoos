@@ -1,0 +1,9 @@
+# Large third-party dev-kit PSDs (>240 MB each, exceed GitHub 100 MB file limit; kept locally)
+templates/lelutka_evox_starter_kit/*.psd
+
+# Redundant zip exports & OS/Python scratch files
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
