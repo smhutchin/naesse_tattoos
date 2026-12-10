@@ -18,6 +18,7 @@ Consolidated Second Life **2K Bakes on Mesh (BOM)** tattoo source library (`SLUV
 
 ## Repository Layout
 
+- **`00_concept_boards/`** — All **5 complete original concept presentation sheets** & raw artwork options in one top-level gallery (including the `UPPER BACK / SHOULDER BLADE` `A1–A3 / B1 Drogo` presentation board recovered directly out of the compressed `.codex` `.jsonl.zst` session archive, `TWO FINALIST DESIGNS`, `DECLAN'S 4 Collarbone Script Concepts`, both Thigh Curve Rework concepts, and both `Infinity Heart D` Face Tattoo concepts).
 - **`00_worn_collection/`** — Immediate ready-to-upload `2048x2048` BOM textures (`Fresh` 95%, `Worn` 70% default, `Faded` 45%) for all 5 designs, plus `_ai_continuity_masters/` (tightly cropped high-resolution transparent masters synced to `drogo-image-continuity` so AI vision encoders never downscale sparse `2048` BOM UV sheets into unreadable micro-specks).
 - **`01_designs/`** — Complete historical design folders, concept calligraphy sheets (`A-Copperplate`, `B-Romantic-Handwritten`, `C-Spencerian`, `D-Modern-Flow`), UV red-line placement guides (`UV_Preview_Worn.png` — guides only, do not upload as wearables), and intermediate V1–V5 placement tests:
   - `01_declan_kelly_body_and_thigh_v1_v3/`
